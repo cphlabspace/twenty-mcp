@@ -1,0 +1,40 @@
+[
+  {
+    "name": "WERD ApS",
+    "legalName": "WERD ApS",
+    "category": "IT",
+    "status": "Prospective",
+    "taxId": "DK18528983",
+    "website": "https://www.werd-it.dk",
+    "phone": { "callingCode": "+45", "number": "43438543" },
+    "address": {
+      "street1": "Sydvestvej 55",
+      "postcode": "2600",
+      "city": "Glostrup",
+      "country": "Denmark"
+    },
+    "notes": "Founded 1995 (as Røsler Distribution). Aliases/brands: Røsler Distribution ApS, IT-shop.eu. Slogan: WE aRe Distribution. International IT hardware distributor — office IT, data storage, POS, server/storage, networking (NACE 4650/4651). Owners: JN Nielsen Holding ApS (90–99.99%), A. Kappel Holding ApS (10–14.99%). Share capital 628,205 DKK. ~29 employees (22 FTE). CEO Jakob Nielsen; board chair Ole Eklund.",
+    "skip": false
+  },
+  {
+    "name": "Tekeurope",
+    "category": "IT",
+    "status": "Prospective",
+    "notes": "DATA PENDING — fill legalName, taxId, website, phone, address before import.",
+    "skip": true
+  },
+  {
+    "name": "Kosatec",
+    "category": "IT",
+    "status": "Prospective",
+    "notes": "DATA PENDING — fill legalName, taxId, website, phone, address before import.",
+    "skip": true
+  },
+  {
+    "name": "Travion",
+    "category": "IT",
+    "status": "Prospective",
+    "notes": "DATA PENDING — fill legalName, taxId, website, phone, address before import.",
+    "skip": true
+  }
+]
